@@ -62,9 +62,9 @@ namespace bxdecay0 {
     tclev  = 0.;
 
     palpha = 100. * prng_();
-    if (palpha <= 0.00078) {
+    if (palpha <= 0.078) {
       goto label_4038;
-    } else if (palpha <= 0.21078) {
+    } else if (palpha <= 21.078) {
       goto label_4151;
     } else {
       goto label_4198;
