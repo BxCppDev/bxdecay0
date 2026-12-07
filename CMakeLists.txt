@@ -219,6 +219,11 @@ set(BxDecay0_HEADERS
   bxdecay0/Te133.h
   bxdecay0/Te133m.h
   bxdecay0/Te134.h
+  bxdecay0/Po216.h # Th232 chain, added 2026-12
+  bxdecay0/Ra224.h # Th232 chain, added 2026-12
+  bxdecay0/Rn220.h # Th232 chain, added 2026-12
+  bxdecay0/Th228.h # Th232 chain, added 2026-12
+  bxdecay0/Th232.h # Th232 chain, added 2026-12
   bxdecay0/Th230.h # Added on the 2020-07-17
   bxdecay0/Th234.h
   bxdecay0/Ti48low.h
@@ -411,6 +416,11 @@ set(BxDecay0_SOURCES
   bxdecay0/Te133.cc
   bxdecay0/Te133m.cc
   bxdecay0/Te134.cc
+  bxdecay0/Po216.cc # Th232 chain, added 2026-12
+  bxdecay0/Ra224.cc # Th232 chain, added 2026-12
+  bxdecay0/Rn220.cc # Th232 chain, added 2026-12
+  bxdecay0/Th228.cc # Th232 chain, added 2026-12
+  bxdecay0/Th232.cc # Th232 chain, added 2026-12
   bxdecay0/Th230.cc  # Added on the 2020-07-17
   bxdecay0/Th234.cc
   bxdecay0/Ti48low.cc
