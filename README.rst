@@ -984,7 +984,7 @@ of their respective authors and/or scientific communities.
 .. _LArSoft: https://larsoft.org/
 .. _DUPhy: https://gdrduphy.in2p3.fr/
 .. _remage: https://github.com/legend-exp/remage
-.. _DUNE: https://github.com/legend-exp/remage
+.. _DUNE: https://www.dunescience.org/
 
 References
 ===========
