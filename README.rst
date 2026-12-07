@@ -493,8 +493,8 @@ before     installation.     First     you     must    declare     the
 ``BXDECAY0_RESOURCE_DIR`` environment variable  to locate the resource
 files which are not installed yet in the proper path. Here we generate
 four Cs137 decay primary events using  the MDL bias mechanism to force
-the beta ray to be emitted along the X-axis (longitude: phi=0 degrees and colatitude: theta=90 degrees
-with zero conical aperture).
+the beta ray to be emitted along the X-axis (longitude: phi=0 degrees and
+colatitude: theta=90 degrees with zero conical aperture).
 
 .. code:: sh
 
@@ -512,9 +512,9 @@ with zero conical aperture).
 ..
 
 The output  file ``/tmp/genCs137.d0c``  contains the summary  of event
-generation  informations.    The  output   file  ``/tmp/genCs137.d0t``
-contains the list of generated events in a very simple ASCII format.
-
+generation informations  using a  *key=value* format. The  output file
+``/tmp/genCs137.d0t`` contains the list of  generated events in a very
+simple ASCII format (see the relevant section in this README file).
 
 
 Install
