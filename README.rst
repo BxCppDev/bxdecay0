@@ -1525,11 +1525,14 @@ From the ``background_isotopes.lis`` resource file:
 * ``Pb212``
 * ``Pb214``
 * ``Po210`` (simplified through pure alpha emission : from tag 1.0.6)
+* ``Po216`` (added : 2026-12-07)
 * ``Po218`` (simplified through pure alpha emission : from tag 1.0.6)
+* ``Ra224`` (added : 2026-12-07)
 * ``Ra226`` (added from Bayeux : 2013-07-11)
 * ``Ra228``
 * ``Rb87``
 * ``Rh106``
+* ``Rn220`` (added : 2026-12-07)
 * ``Rn222`` (added : 2020-07-17)
 * ``Sb125``
 * ``Sb126``
@@ -1541,7 +1544,9 @@ From the ``background_isotopes.lis`` resource file:
 * ``Te133``
 * ``Te133m``
 * ``Te134``
+* ``Th228`` (added : 2026-12-07)
 * ``Th230`` (simplified through pure alpha emission : from tag 1.0.6)
+* ``Th232`` (added : 2026-12-07)
 * ``Th234``
 * ``Tl207``
 * ``Tl208``

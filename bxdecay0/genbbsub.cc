@@ -133,6 +133,11 @@
 #include <bxdecay0/Te133m.h>
 #include <bxdecay0/Te134.h>
 #include <bxdecay0/Th230.h>
+#include <bxdecay0/Po216.h>
+#include <bxdecay0/Ra224.h>
+#include <bxdecay0/Rn220.h>
+#include <bxdecay0/Th228.h>
+#include <bxdecay0/Th232.h>
 #include <bxdecay0/Th234.h>
 #include <bxdecay0/Ti48low.h>
 #include <bxdecay0/Tl207.h>
@@ -2159,6 +2164,11 @@ namespace bxdecay0 {
         } else if (name_starts_with(chnuclide_, "Te133m")) {
         } else if (name_starts_with(chnuclide_, "Te133")) {
         } else if (name_starts_with(chnuclide_, "Te134")) {
+        } else if (name_starts_with(chnuclide_, "Po216")) {
+        } else if (name_starts_with(chnuclide_, "Ra224")) {
+        } else if (name_starts_with(chnuclide_, "Rn220")) {
+        } else if (name_starts_with(chnuclide_, "Th228")) {
+        } else if (name_starts_with(chnuclide_, "Th232")) {
         } else if (name_starts_with(chnuclide_, "Th230")) {
         } else if (name_starts_with(chnuclide_, "Th234")) {
         } else if (name_starts_with(chnuclide_, "Tl207")) {
@@ -2606,6 +2616,21 @@ namespace bxdecay0 {
       }
       if (name_starts_with(chnuclide_, "Te134")) {
         Te134(prng_, event_, 0., tdnuc);
+      }
+      if (name_starts_with(chnuclide_, "Po216")) {
+        Po216(prng_, event_, 0., tdnuc);
+      }
+      if (name_starts_with(chnuclide_, "Ra224")) {
+        Ra224(prng_, event_, 0., tdnuc);
+      }
+      if (name_starts_with(chnuclide_, "Rn220")) {
+        Rn220(prng_, event_, 0., tdnuc);
+      }
+      if (name_starts_with(chnuclide_, "Th228")) {
+        Th228(prng_, event_, 0., tdnuc);
+      }
+      if (name_starts_with(chnuclide_, "Th232")) {
+        Th232(prng_, event_, 0., tdnuc);
       }
       if (name_starts_with(chnuclide_, "Th230")) {
         Th230(prng_, event_, 0., tdnuc);

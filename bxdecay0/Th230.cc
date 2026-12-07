@@ -160,14 +160,14 @@ namespace bxdecay0 {
     goto label_67;
 
   label_4620:
-    decay0_alpha(prng_, event_, 4.46205, 0., 0., t);
+    decay0_alpha(prng_, event_, 4.6205, 0., 0., t);
   label_67:
     thlev = 0.;
     decay0_gamma(prng_, event_, 0.06767, tclev, thlev, tdlev);
     return;
 
   label_4687:
-    decay0_alpha(prng_, event_, 4.46870, 0., 0., t);
+    decay0_alpha(prng_, event_, 4.6870, 0., 0., t);
     return;
   }
 
