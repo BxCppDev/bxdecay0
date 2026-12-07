@@ -3,8 +3,8 @@ BxDecay0 - C++ port of the legacy Decay0 FORTRAN library
 ============================================================================
 
 :authors: François Mauger, Volodymyr Tretyak
-:date: 2025-12-17
-:copyright: Copyright (C) 2017-2025 the BxCppDev group
+:date: 2026-12-07
+:copyright: Copyright (C) 2017-2026 the BxCppDev group
 
 .. image:: resources/images/logo/bxdecay0_logo_su.png
    :width: 20%
@@ -201,6 +201,15 @@ GSL_, ROOT_ or whatever).
 - Release 1.2.0:
 
   - Add Ga68, Sc44, Sc44m, Se83 generators (cosmogenics)
+ 
+- Release 1.2.1:
+    
+  - Update Po214 half-live
+
+- Release 1.2.2 :
+
+  - Fix U238 and Th230 generators
+  - Po216, Ra224, Rn220, Th228 and Th232 (Th232 decay chain)
     
     
 .. _SuperNEMO: http://supernemo.org/
@@ -248,7 +257,7 @@ Installing BxDecay0
 Preparation of your system
 --------------------------
 
-BxDecay0 is developped on a  Ubuntu Linux (currently 22.04 LTS) and should
+BxDecay0 is developped on a  Ubuntu Linux (currently 24.04 LTS) and should
 work on  any Unix/BSD  flavor with  a recent  C++ compiler  with c++11
 support (i.e. GNU g++ >= 4.9 or clang) including macOS.
 
@@ -295,9 +304,13 @@ your own system.
   .. code:: sh
 
      $ sudo apt-get install clang-format clang-tidy
+  ..
 
-Requirements for macOS (Catalina)
----------------------------------
+Requirements for macOS (Catalina, version 10.15)
+----------------------------------------------------
+
+*Warning : The following guidelines are related to an old version of macOS and may be osbsolete.* 
+
 If you use the Homebrew package manager, then all dependencies can be obtained through
 that:
 
@@ -317,7 +330,7 @@ that:
      $ brew install cmake gsl
   ..
      
-#. Install git-lfs (required for DBD gA data):
+#. Install git-lfs (required for using DBD gA generators ans associated data):
 
    .. code:: sh
 
@@ -945,7 +958,8 @@ Authors and contributors
 * Corto Beck and Lenny Brunel (Mines Paris, IJCLab) added Ga68, Sc44, Sc44m, Se83 generators
 * Luigi Pertoldi and Manuel Huber (T. U. München) provide the
   `BxDecay0 conda-forge packaging`_.
-
+* Jieran (James) Shen (University of Pennsylvania, DUNE experiment) added Po216, Ra224, Rn220, Th228 and Th232 (Th232 decay chain from ENDF/B-VIII.1 decay sublibrary) and fixed U238 and Th230 generators.
+  
 .. _`BxDecay0's Arch Linux packaging`: https://aur.archlinux.org/packages/?O=0&K=bxdecay0 
 .. _`BxDecay0 conda-forge packaging`: https://anaconda.org/conda-forge/bxdecay0
 
@@ -959,6 +973,7 @@ Who uses and supports BxDecay0...
   neutrino experiments, has incorporated the BxDecay0 library (2020+).
 * The DUPhy_  research group (Deep Underground Physics).
 * The remage_ project of the LEGEND collaboration
+* The DUNE_ Collaboration
   
 .. image:: resources/images/supporters/logo_panel.png
    :height: 120
@@ -969,6 +984,7 @@ of their respective authors and/or scientific communities.
 .. _LArSoft: https://larsoft.org/
 .. _DUPhy: https://gdrduphy.in2p3.fr/
 .. _remage: https://github.com/legend-exp/remage
+.. _DUNE: https://github.com/legend-exp/remage
 
 References
 ===========
@@ -1505,6 +1521,7 @@ From the ``background_isotopes.lis`` resource file:
 * ``Eu147``
 * ``Eu152``
 * ``Eu154``
+* ``Ga68``
 * ``Gd146``
 * ``Hf182``
 * ``I126``
@@ -1534,9 +1551,12 @@ From the ``background_isotopes.lis`` resource file:
 * ``Rh106``
 * ``Rn220`` (added : 2026-12-07)
 * ``Rn222`` (added : 2020-07-17)
+* ``Sc44``
+* ``Sc44m``
 * ``Sb125``
 * ``Sb126``
 * ``Sb133``
+* ``Se83``
 * ``Sr90``
 * ``Ta180m-B-``
 * ``Ta180m-EC``
